@@ -1,1 +1,2 @@
-# GPU-Accelerated-Batch-Signal-Processing-at-Scale-on-Kaggle-PyTorch-CUDA
+# GPU-Accelerated-Batch-Signal-Processing-at-Scale-on-Kaggle-PyTorch-CUDA-
+I built a GPU-based batch signal processing pipeline that handles both assignment-scale scenarios in a single execution: hundreds of small signals and tens of large signals. Each input is a CSV signal, and the pipeline applies three processing stages on the GPU: min-max normalization, moving-average smoothing, and gradient-magnitude extraction.
